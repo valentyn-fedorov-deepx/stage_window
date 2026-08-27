@@ -1,0 +1,4 @@
+# Nothing beyond the standard library.
+#
+# ffmpeg / ffprobe must be on PATH for the optional visibility guard
+# (frame_detail.py); everything else reads the ndjson artifacts directly.
